@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Enterprise Next.js Boilerplate
 
-## Getting Started
+An Enterprise-grade boilerplate built with Next.js App Router, Tailwind CSS, Zustand, React Hook Form, Zod, and Axios.
 
-First, run the development server:
+## 🛠 Environment Setup
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Clone the repository to your local machine.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run npm install to install dependencies.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Duplicate the .env.example file, rename it to .env, and fill in the required environment variables.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Run npm run dev to start the development server.
 
-## Learn More
+## 🤖 Automated Code Scaffolding (Plop.js)
 
-To learn more about Next.js, take a look at the following resources:
+This project strictly utilizes Plop.js to automatically generate structurally compliant files. To maintain architectural consistency and avoid errors, absolutely DO NOT create files or folders manually.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Run the following command in your Terminal whenever you need to add a new feature or component:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+npm run generate
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The system will prompt you with 3 options:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+page: Create a new Route/Page (Automatically includes layout.tsx, loading.tsx, error.tsx, and an internal _components folder).
+
+local-ui: Create a localized UI Component scoped strictly to a specific route's _components directory.
+
+global-ui: Create a globally reusable Component (e.g., Buttons, Modals, Containers, Shells) placed in components/ui or components/layouts.
