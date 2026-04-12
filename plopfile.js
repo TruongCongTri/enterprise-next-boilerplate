@@ -1,4 +1,4 @@
-module.exports = function (plop) {
+export default function (plop) {
   // GENERATOR 1: CREATE NEW PAGE IN APP ROUTER
   plop.setGenerator("page", {
     description:
@@ -215,4 +215,4 @@ module.exports = function (plop) {
       return actions;
     },
   });
-};
+}
