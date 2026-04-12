@@ -1,7 +1,7 @@
 // Defines ALL entities/resources in the system
 export const RESOURCES = {
   USER: "User",
-  COURSE: "Course",
+  PRODUCT: "Product",
   CATEGORY: "Category",
   LESSON: "Lesson",
   PAYMENT: "Payment",
